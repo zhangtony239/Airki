@@ -1,6 +1,6 @@
 # Airki
 
-English | [简体中文](README_zh.md) | [日本語](README_ja.md)
+**English** | [简体中文](README_zh.md) | [日本語](README_ja.md)
 
 This repository serves as the **public repository for the IP image, character profile, and related creative works of “Airki,” an original character (OC) created by Tony Zhang**.
 

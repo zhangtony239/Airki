@@ -1,6 +1,6 @@
 # Airki
 
-[English](README.md) | 简体中文 | [日本語](README_ja.md)
+[English](README.md) | **简体中文** | [日本語](README_ja.md)
 
 本仓库为 **Tony Zhang 个人原创角色（Original Character, OC）「Airki」的 IP 形象、角色设定及相关创作内容公示仓库**。
 

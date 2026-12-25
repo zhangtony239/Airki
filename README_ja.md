@@ -1,6 +1,6 @@
 # Airki
 
-[English](README.md) | [简体中文](README_zh.md) | 日本語
+[English](README.md) | [简体中文](README_zh.md) | **日本語**
 
 本リポジトリは、**Tony Zhang のオリジナルキャラクター（Original Character、OC）「Airki」の IP イメージ、キャラクター設定、および関連する創作物を公開するためのリポジトリ**です。
 
